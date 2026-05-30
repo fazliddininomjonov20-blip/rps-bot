@@ -1,0 +1,1 @@
+worker: python bot.py 8214825132:AAF2XGwcJFIGiQvSluYHtZ7mW7RdU_sV5Hc
